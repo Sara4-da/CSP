@@ -117,7 +117,7 @@ class Constraint{
  bool checkFairness(){
       bool worked[3]={false,false,false};
       string doctors[3] = { "Dr. Adams", "Dr. Baker","Dr. Clark"};
-    for(int i=2;i<size;i++){
+    for(int i=0;i<size;i++){
         if(va[i].isAssigned()){
             string assignedDoctor = va[i].getAssignedDoctor();
             for(int k=0;k<3;k++){
